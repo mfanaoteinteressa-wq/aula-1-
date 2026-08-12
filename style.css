@@ -1,0 +1,16 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{ 
+    overflow:hidden;
+    background: #ff0000;
+}
+
+canvas {
+    display:block;
+    background: #6e2a2a;
+    margin:auto;
+}
