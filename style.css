@@ -6,11 +6,11 @@
 
 body{ 
     overflow:hidden;
-    background: #ff0000;
+    background: #bda6fc;
 }
 
 canvas {
     display:block;
-    background: #6e2a2a;
+    background: #b379ff;
     margin:auto;
 }
